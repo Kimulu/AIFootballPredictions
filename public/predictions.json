@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T03:59:47Z",
+  "generatedAt": "2026-12-18T03:20:47Z",
   "market": "over_2_5_goals",
   "competitions": {
     "E0": {
@@ -33,7 +33,7 @@
       "date": "2026-12-18 19:30:00",
       "status": "TIMED",
       "matchday": 14,
-      "bucket": "upcoming",
+      "bucket": "today",
       "home_team": "Bayern Munich",
       "away_team": "Werder Bremen",
       "home_team_crest": "https://crests.football-data.org/5.png",
@@ -55,7 +55,7 @@
       "date": "2026-12-18 19:45:00",
       "status": "TIMED",
       "matchday": 16,
-      "bucket": "upcoming",
+      "bucket": "today",
       "home_team": "Lecce",
       "away_team": "Inter",
       "home_team_crest": "https://crests.football-data.org/5890.png",
@@ -555,8 +555,7 @@
   ],
   "buckets": {
     "yesterday": [],
-    "today": [],
-    "upcoming": [
+    "today": [
       {
         "matchId": 565894,
         "league": "D1",
@@ -566,7 +565,7 @@
         "date": "2026-12-18 19:30:00",
         "status": "TIMED",
         "matchday": 14,
-        "bucket": "upcoming",
+        "bucket": "today",
         "home_team": "Bayern Munich",
         "away_team": "Werder Bremen",
         "home_team_crest": "https://crests.football-data.org/5.png",
@@ -588,7 +587,7 @@
         "date": "2026-12-18 19:45:00",
         "status": "TIMED",
         "matchday": 16,
-        "bucket": "upcoming",
+        "bucket": "today",
         "home_team": "Lecce",
         "away_team": "Inter",
         "home_team_crest": "https://crests.football-data.org/5890.png",
@@ -600,7 +599,9 @@
           "prob_over": 0.925586,
           "prob_under": 0.074414
         }
-      },
+      }
+    ],
+    "upcoming": [
       {
         "matchId": 560695,
         "league": "E0",
